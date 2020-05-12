@@ -8,15 +8,14 @@ We shall Adopt [PEP287](https://www.python.org/dev/peps/pep-0287/) recommendatio
 
 ```
 def break_leg(param1, param2):
-"""
-This method breaks a leg.
+    """
+    This method breaks a leg.
 
-:param param1: this is a first param
-:param param2: this is a second param
-:returns: this is a description of what is returned
-:raises keyError: raises an exception
-"""
-"""
+    :param param1: this is a first param
+    :param param2: this is a second param
+    :returns: this is a description of what is returned
+    :raises keyError: raises an exception
+    """
 ```
 
 Also [here](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) is a fantastic cheatsheet for writing markdown.
