@@ -5,3 +5,5 @@ In the near future, we may use this wiki to contain 1) setup details that do not
 
 Documentation Convention:
 We shall Adopt [PEP287](https://www.python.org/dev/peps/pep-0287/) recommendation to use the reStructuredText (reST) format for documentation . This is a widely-adopted format that is used by Sphinx to auto-generate documentation. 
+
+Also [here](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) is a fantastic cheatsheet for writing markdown.
